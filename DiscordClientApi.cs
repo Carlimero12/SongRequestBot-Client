@@ -8,7 +8,7 @@ namespace SongRequestBot
 {
 public class DiscordClientApi()
 {
-    public static GatewayClient client = new(new BotToken("REMOVED_DISCORD_TOKEN0"), new GatewayClientConfiguration
+    public static GatewayClient client = new(new BotToken(TLIBSecrets.config().discordToken), new GatewayClientConfiguration
     {
         Logger = new ConsoleLogger(),
         Intents = GatewayIntents.GuildMessages | GatewayIntents.DirectMessages | GatewayIntents.MessageContent,
