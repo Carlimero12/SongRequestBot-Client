@@ -12,4 +12,4 @@ Files are located under `bin/Release/<framework>/<runtime>/publish`
 
 
 ## Not Maintained
-This repository will only receive essential bug fixes and features. Consider using the server version (usable for client too) if you need the new features.
+This repository will only receive essential bug fixes and features. Consider using the server version (usable for client too) if you like the current version (https://github.com/Carlimero12/SongRequestBot)
